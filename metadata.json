@@ -1,0 +1,6 @@
+{
+  "name": "ROSE AI",
+  "description": "Advanced personal Voice & AI Assistant powered by Google Gemini, with voice conversation, contextual memory, daily briefings, routines, and device automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
